@@ -1,5 +1,0 @@
-2026/11/25-22:07:52.957 4c8 Delete type=3 #1
-2026/11/25-22:14:01.895 2b1c Level-0 table #5: started
-2026/11/25-22:14:01.903 2b1c Level-0 table #5: 507 bytes OK
-2026/11/25-22:14:01.905 2b1c Delete type=0 #3
-2026/11/25-22:14:01.905 2b1c Manual compaction at level-0 from 'undefined' @ 72057594037927935 : 1 .. 'undefined' @ 0 : 0; will stop at (end)
