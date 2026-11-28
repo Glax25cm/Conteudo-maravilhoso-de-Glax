@@ -1,0 +1,45 @@
+{
+  "id": "conteudo-maravilhoso-de-glax",
+  "title": "Conteudo Maravilhoso de Glax",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "Talento",
+      "label": "Talentos (Glax)",
+      "path": "packs/Talento",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "Origem-de-Personagens",
+      "label": "Origem de Personagens (Glax)",
+      "path": "packs/Origem-de-Personagens",
+      "type": "Item",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "authors": [
+    {
+      "name": "Glax",
+      "flags": {}
+    }
+  ],
+  "description": ""
+}
